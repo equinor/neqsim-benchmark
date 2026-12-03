@@ -52,6 +52,21 @@ indicative, not a release-quality performance gate. See the
 - Builds and solves a five-tray deethanizer with a reboiler for each configured solver.
 - JMH parameterizes six solver types; the result combines outlet gas flow and liquid outlet temperature.
 
+**`IndependentTrainsBenchmark`**
+- `compressorsSerial` and `compressorsParallel` repeatedly run batches of eight independent
+  compressors, the latter using NeqSim's thread pool and waiting for every task.
+- `framework` reruns warmed independent trains without profiling; `profiledFramework` enables
+  NeqSim's per-unit profiler. Both compare sequential and optimized execution with 1, 4 and 8 trains.
+- The profiled benchmark includes profile collection and aggregation in its JMH timing. Its
+  auxiliary event totals give wall, total unit and equipment-class nanoseconds and calls;
+  divide each total by `runs` for per-run values. Cached unchanged units may contribute no calls.
+  Parallel unit time can exceed wall time, so wall minus unit time is not a reliable parallel
+  framework-overhead measurement.
+- These workloads migrate `RawTimingBenchmarkTest` and `ProfilingBenchmarkTest` from NeqSim.
+  Run a short check against a locally installed candidate with
+  `mvn clean package -Dneqsim.version=<candidate-version>` and
+  `java -jar target/benchmarks.jar 'IndependentTrainsBenchmark.*' -wi 0 -i 1 -r 1s -f 1`.
+
 **`LargeProcessModelBenchmark.coldStartBuildRunReport`**
 - Builds the full oil-and-gas platform model, runs five outer iterations, and generates its JSON report.
 - Returns report length plus export-gas flow as a checksum.
