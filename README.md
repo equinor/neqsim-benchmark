@@ -50,7 +50,25 @@ indicative, not a release-quality performance gate. See the
 
 **`DistillationSolverBenchmark.deethanizer`**
 - Builds and solves a five-tray deethanizer with a reboiler for each configured solver.
-- JMH parameterizes six solver types; the result combines outlet gas flow and liquid outlet temperature.
+- JMH parameterizes direct substitution, inside-out, matrix inside-out, Newton,
+  Naphtali-Sandholm, MESH residual and AUTO; the result combines outlet gas flow
+  and liquid outlet temperature.
+
+**`DistillationSolverBenchmark.representativeColumn`**
+- Adds the core `SolverSpeedBenchmark` ten-tray deethanizer, depropanizer,
+  debutanizer and lean demethanizer cases without another timing runner.
+- Preserves compositions, feed stages/rates, pressure/temperature specifications,
+  iteration limits and explicit case tolerances, including two inner-loop steps
+  for inside-out and matrix inside-out.
+- The restored five-tray case now also uses those two inner-loop steps (the
+  older external helper used the library default); compare identical suite revisions.
+- Both methods time fresh construction, feed flash and column solve, as the
+  original external benchmark did (the old core timer measured only `column.run()`).
+  These are not directly comparable to old core TSV timings. An unsuccessful
+  solve throws with convergence diagnostics rather than returning a timing checksum.
+- Core `DistillationSolverBenchmarkTest` remains in NeqSim, retaining convergence,
+  balances, result-equivalence, solve-status and solver-behavior checks. The external
+  test runs every JMH solver/case pair against the selected dependency.
 
 **`LargeProcessModelBenchmark.coldStartBuildRunReport`**
 - Builds the full oil-and-gas platform model, runs five outer iterations, and generates its JSON report.
@@ -204,6 +222,31 @@ required-check rule can block PRs that do not change benchmark files.
 
 `mvn verify` runs the project's smoke tests. Java 17 or later is required; the
 default NeqSim dependency is declared in [pom.xml](pom.xml).
+
+### Distillation migration verification
+
+The distillation suite requires the solver and solve-status APIs present in
+NeqSim 3.24.0, 3.26.0 and the default 3.28.0 (and the current core candidate).
+Older releases such as 3.1.0 lack required enum constants and methods and are
+unsupported by this suite revision: compilation or solver selection fails
+explicitly. There is no reflective fallback, solver substitution, or skipped
+compatibility test. Use the same suite revision and supported artifact for a
+comparison; an unsupported build is not timing evidence.
+
+To check a locally installed core candidate without changing the shared POM:
+
+```sh
+mvn -B -ntp clean verify -Dneqsim.version=<candidate-version> \
+  -Dtest=com.equinor.neqsim.benchmark.process.DistillationSolverBenchmarkTest \
+  -DargLine=-Xmx1g -Dsurefire.forkedProcessTimeoutInSeconds=600
+java -jar target/benchmarks.jar -l '.*DistillationSolverBenchmark.*'
+java -Xmx1g -jar target/benchmarks.jar '.*DistillationSolverBenchmark.*' \
+  -p solver=DIRECT_SUBSTITUTION -bm ss -wi 0 -i 1 -f 1 -foe true -t 1
+```
+
+The single-shot run is bounded discovery/execution evidence, not a performance
+claim. Omit the solver override for all seven solvers. Normal JMH warmup and
+measurement settings remain on the class.
 
 The timing comparison builds each NeqSim version with `-DskipTests`: it only
 needs the compiled `benchmarks.jar`, and the JUnit smoke tests check NeqSim
