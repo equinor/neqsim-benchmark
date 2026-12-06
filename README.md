@@ -10,6 +10,11 @@ no overall gain. Compare matching suite revisions; hosted-runner timings are
 indicative, not a release-quality performance gate. See the
 [archive guide](benchmark-results/README.md) for retained run evidence.
 
+## Contributing
+
+New benchmarks are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for what
+makes a good benchmark, where it goes, how to test it and the PR checklist.
+
 ## Benchmark functions
 
 ### Flash
