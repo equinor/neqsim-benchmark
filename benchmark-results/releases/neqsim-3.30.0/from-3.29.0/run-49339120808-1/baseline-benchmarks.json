@@ -1,0 +1,7283 @@
+[
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.flash.FlashBenchmark.phAndPsFlashWellFluid",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 12.748100596179379,
+      "scoreError": 0.6209452977273542,
+      "scoreConfidence": [
+        12.127155298452024,
+        13.369045893906733
+      ],
+      "scorePercentiles": {
+        "0.0": 12.454157708074534,
+        "50.0": 12.702208452531647,
+        "90.0": 13.113194307189543,
+        "95.0": 13.113194307189543,
+        "99.0": 13.113194307189543,
+        "99.9": 13.113194307189543,
+        "99.99": 13.113194307189543,
+        "99.999": 13.113194307189543,
+        "99.9999": 13.113194307189543,
+        "100.0": 13.113194307189543
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          12.733296018987343,
+          12.454157708074534,
+          12.856176474358975
+        ],
+        [
+          13.113194307189543,
+          12.671120886075949,
+          12.660658182389938
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.flash.FlashBenchmark.tpFlashLeanGas",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 0.7732384080217353,
+      "scoreError": 0.04842882945797218,
+      "scoreConfidence": [
+        0.724809578563763,
+        0.8216672374797075
+      ],
+      "scorePercentiles": {
+        "0.0": 0.7552612053605134,
+        "50.0": 0.7710231206102027,
+        "90.0": 0.7978862991623454,
+        "95.0": 0.7978862991623454,
+        "99.0": 0.7978862991623454,
+        "99.9": 0.7978862991623454,
+        "99.99": 0.7978862991623454,
+        "99.999": 0.7978862991623454,
+        "99.9999": 0.7978862991623454,
+        "100.0": 0.7978862991623454
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.7707051371340524,
+          0.7886723866771778,
+          0.7978862991623454
+        ],
+        [
+          0.7555643157099697,
+          0.7552612053605134,
+          0.7713411040863531
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.flash.FlashBenchmark.tpFlashWellFluidPr",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 5.2235469380535635,
+      "scoreError": 0.6882140117666559,
+      "scoreConfidence": [
+        4.535332926286908,
+        5.911760949820219
+      ],
+      "scorePercentiles": {
+        "0.0": 5.060972601010101,
+        "50.0": 5.156474567582789,
+        "90.0": 5.711283532763533,
+        "95.0": 5.711283532763533,
+        "99.0": 5.711283532763533,
+        "99.9": 5.711283532763533,
+        "99.99": 5.711283532763533,
+        "99.999": 5.711283532763533,
+        "99.9999": 5.711283532763533,
+        "100.0": 5.711283532763533
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          5.126988565217391,
+          5.711283532763533,
+          5.190754106217617
+        ],
+        [
+          5.060972601010101,
+          5.065322253164557,
+          5.185960569948186
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.flash.FlashBenchmark.tpFlashWellFluidSrk",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 5.2783046193055565,
+      "scoreError": 0.22139898235158098,
+      "scoreConfidence": [
+        5.056905636953975,
+        5.499703601657138
+      ],
+      "scorePercentiles": {
+        "0.0": 5.168983033591731,
+        "50.0": 5.270690437603446,
+        "90.0": 5.40838922972973,
+        "95.0": 5.40838922972973,
+        "99.0": 5.40838922972973,
+        "99.9": 5.40838922972973,
+        "99.99": 5.40838922972973,
+        "99.999": 5.40838922972973,
+        "99.9999": 5.40838922972973,
+        "100.0": 5.40838922972973
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          5.283235226912929,
+          5.245134471204189,
+          5.168983033591731
+        ],
+        [
+          5.40838922972973,
+          5.258145648293963,
+          5.305940106100795
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.flash.FlashBenchmark.tpFlashWellFluidWithProperties",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 8.83650328188866,
+      "scoreError": 0.7674890489345885,
+      "scoreConfidence": [
+        8.069014232954071,
+        9.60399233082325
+      ],
+      "scorePercentiles": {
+        "0.0": 8.51353689787234,
+        "50.0": 8.758534111937452,
+        "90.0": 9.2969385,
+        "95.0": 9.2969385,
+        "99.0": 9.2969385,
+        "99.9": 9.2969385,
+        "99.99": 9.2969385,
+        "99.999": 9.2969385,
+        "99.9999": 9.2969385,
+        "100.0": 9.2969385
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          8.993488143497759,
+          8.72503047826087,
+          8.51353689787234
+        ],
+        [
+          9.2969385,
+          8.792037745614035,
+          8.697987926086956
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.flash.TPflash.testFlash",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 289.18890269047614,
+      "scoreError": 42.44166235572949,
+      "scoreConfidence": [
+        246.74724033474666,
+        331.6305650462056
+      ],
+      "scorePercentiles": {
+        "0.0": 275.294980375,
+        "50.0": 284.8943934375,
+        "90.0": 315.4236474285714,
+        "95.0": 315.4236474285714,
+        "99.0": 315.4236474285714,
+        "99.9": 315.4236474285714,
+        "99.99": 315.4236474285714,
+        "99.999": 315.4236474285714,
+        "99.9999": 315.4236474285714,
+        "100.0": 315.4236474285714
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          282.360320875,
+          287.428466,
+          315.4236474285714
+        ],
+        [
+          297.4935587142857,
+          277.13244275,
+          275.294980375
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.flash.TPflash_UMR.testFlash_UMR",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 350.37824352777784,
+      "scoreError": 46.101322131115204,
+      "scoreConfidence": [
+        304.27692139666266,
+        396.479565658893
+      ],
+      "scorePercentiles": {
+        "0.0": 333.9073215,
+        "50.0": 349.25787375,
+        "90.0": 377.171131,
+        "95.0": 377.171131,
+        "99.0": 377.171131,
+        "99.9": 377.171131,
+        "99.99": 377.171131,
+        "99.999": 377.171131,
+        "99.9999": 377.171131,
+        "100.0": 377.171131
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          353.899525,
+          344.6162225,
+          334.4213946666667
+        ],
+        [
+          377.171131,
+          333.9073215,
+          358.2538665
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.fluidmechanics.PipeFlowSolverBenchmark.singlePhaseGasPipelineSteadyState",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 344.98240830555557,
+      "scoreError": 8.534868452847698,
+      "scoreConfidence": [
+        336.44753985270785,
+        353.5172767584033
+      ],
+      "scorePercentiles": {
+        "0.0": 340.7489025,
+        "50.0": 344.92087308333333,
+        "90.0": 349.5435448333333,
+        "95.0": 349.5435448333333,
+        "99.0": 349.5435448333333,
+        "99.9": 349.5435448333333,
+        "99.99": 349.5435448333333,
+        "99.999": 349.5435448333333,
+        "99.9999": 349.5435448333333,
+        "100.0": 349.5435448333333
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          349.5435448333333,
+          344.4600915,
+          345.3816546666667
+        ],
+        [
+          342.990905,
+          340.7489025,
+          346.76935133333336
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.fluidmechanics.PipeFlowSolverBenchmark.twoPhaseNonEquilibriumPipeSteadyState",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 747.2212763333333,
+      "scoreError": 76.13564161853131,
+      "scoreConfidence": [
+        671.085634714802,
+        823.3569179518646
+      ],
+      "scorePercentiles": {
+        "0.0": 717.467214,
+        "50.0": 742.5396091666667,
+        "90.0": 797.707931,
+        "95.0": 797.707931,
+        "99.0": 797.707931,
+        "99.9": 797.707931,
+        "99.99": 797.707931,
+        "99.999": 797.707931,
+        "99.9999": 797.707931,
+        "100.0": 797.707931
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          747.544861,
+          734.7166113333334,
+          797.707931
+        ],
+        [
+          737.5343573333333,
+          748.3566833333333,
+          717.467214
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.numerics.LinearAlgebraKernelBenchmark.dataReconciliation",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "nodes": "20"
+    },
+    "primaryMetric": {
+      "score": 0.09045903182308812,
+      "scoreError": 0.013741756262412006,
+      "scoreConfidence": [
+        0.07671727556067612,
+        0.10420078808550012
+      ],
+      "scorePercentiles": {
+        "0.0": 0.08589619526754273,
+        "50.0": 0.08990118510541331,
+        "90.0": 0.0960904393735588,
+        "95.0": 0.0960904393735588,
+        "99.0": 0.0960904393735588,
+        "99.9": 0.0960904393735588,
+        "99.99": 0.0960904393735588,
+        "99.999": 0.0960904393735588,
+        "99.9999": 0.0960904393735588,
+        "100.0": 0.0960904393735588
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.08617296656901603,
+          0.08589619526754273,
+          0.08606010846276298
+        ],
+        [
+          0.0960904393735588,
+          0.09490507762383754,
+          0.0936294036418106
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.numerics.LinearAlgebraKernelBenchmark.dataReconciliation",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "nodes": "100"
+    },
+    "primaryMetric": {
+      "score": 6.629193521327653,
+      "scoreError": 0.7313006090346057,
+      "scoreConfidence": [
+        5.897892912293047,
+        7.360494130362259
+      ],
+      "scorePercentiles": {
+        "0.0": 6.454504264516129,
+        "50.0": 6.504688008116883,
+        "90.0": 7.131357480427046,
+        "95.0": 7.131357480427046,
+        "99.0": 7.131357480427046,
+        "99.9": 7.131357480427046,
+        "99.99": 7.131357480427046,
+        "99.999": 7.131357480427046,
+        "99.9999": 7.131357480427046,
+        "100.0": 7.131357480427046
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          6.697867133779265,
+          6.505151493506493,
+          6.504224522727273
+        ],
+        [
+          6.454504264516129,
+          6.4820562330097085,
+          7.131357480427046
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.numerics.LinearAlgebraKernelBenchmark.levenbergMarquardtAntoine",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 0.5773512288156745,
+      "scoreError": 0.061770891935709865,
+      "scoreConfidence": [
+        0.5155803368799646,
+        0.6391221207513843
+      ],
+      "scorePercentiles": {
+        "0.0": 0.5517000987313845,
+        "50.0": 0.5726329074284255,
+        "90.0": 0.6123208500153046,
+        "95.0": 0.6123208500153046,
+        "99.0": 0.6123208500153046,
+        "99.9": 0.6123208500153046,
+        "99.99": 0.6123208500153046,
+        "99.999": 0.6123208500153046,
+        "99.9999": 0.6123208500153046,
+        "100.0": 0.6123208500153046
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.6123208500153046,
+          0.5917942647928994,
+          0.5660374060554613
+        ],
+        [
+          0.5792284088013897,
+          0.5517000987313845,
+          0.5630263444976077
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.numerics.LinearAlgebraKernelBenchmark.levenbergMarquardtDoubleExponential",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 1.4081692217142614,
+      "scoreError": 0.24104625839952276,
+      "scoreConfidence": [
+        1.1671229633147386,
+        1.6492154801137842
+      ],
+      "scorePercentiles": {
+        "0.0": 1.3270552068965518,
+        "50.0": 1.405449671183147,
+        "90.0": 1.5062258637048194,
+        "95.0": 1.5062258637048194,
+        "99.0": 1.5062258637048194,
+        "99.9": 1.5062258637048194,
+        "99.99": 1.5062258637048194,
+        "99.999": 1.5062258637048194,
+        "99.9999": 1.5062258637048194,
+        "100.0": 1.5062258637048194
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          1.3367901507671782,
+          1.3274464571997346,
+          1.3270552068965518
+        ],
+        [
+          1.5062258637048194,
+          1.4741091915991158,
+          1.4773884601181684
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.Compressor_Benchmark.compressorprocess",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 15.331840821219629,
+      "scoreError": 7.668924520777986,
+      "scoreConfidence": [
+        7.662916300441643,
+        23.000765341997614
+      ],
+      "scorePercentiles": {
+        "0.0": 12.782496840764331,
+        "50.0": 14.591498613754666,
+        "90.0": 20.24118501010101,
+        "95.0": 20.24118501010101,
+        "99.0": 20.24118501010101,
+        "99.9": 20.24118501010101,
+        "99.99": 20.24118501010101,
+        "99.999": 20.24118501010101,
+        "99.9999": 20.24118501010101,
+        "100.0": 20.24118501010101
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          20.24118501010101,
+          14.063482874125874,
+          13.35030654
+        ],
+        [
+          16.43405930894309,
+          15.119514353383458,
+          12.782496840764331
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.deethanizer",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "solver": "DIRECT_SUBSTITUTION"
+    },
+    "primaryMetric": {
+      "score": 802.3963376666667,
+      "scoreError": 50.93348102724384,
+      "scoreConfidence": [
+        751.4628566394229,
+        853.3298186939105
+      ],
+      "scorePercentiles": {
+        "0.0": 781.036925,
+        "50.0": 805.1313268333333,
+        "90.0": 829.1045263333333,
+        "95.0": 829.1045263333333,
+        "99.0": 829.1045263333333,
+        "99.9": 829.1045263333333,
+        "99.99": 829.1045263333333,
+        "99.999": 829.1045263333333,
+        "99.9999": 829.1045263333333,
+        "100.0": 829.1045263333333
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          811.1950353333333,
+          803.9552403333333,
+          781.036925
+        ],
+        [
+          829.1045263333333,
+          806.3074133333333,
+          782.7788856666666
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.deethanizer",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "solver": "INSIDE_OUT"
+    },
+    "primaryMetric": {
+      "score": 407.43413094444446,
+      "scoreError": 31.920389466917076,
+      "scoreConfidence": [
+        375.5137414775274,
+        439.35452041136153
+      ],
+      "scorePercentiles": {
+        "0.0": 392.0759733333333,
+        "50.0": 407.51866566666666,
+        "90.0": 422.5177138,
+        "95.0": 422.5177138,
+        "99.0": 422.5177138,
+        "99.9": 422.5177138,
+        "99.99": 422.5177138,
+        "99.999": 422.5177138,
+        "99.9999": 422.5177138,
+        "100.0": 422.5177138
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          422.5177138,
+          411.859955,
+          403.1773763333333
+        ],
+        [
+          416.0535632,
+          398.920204,
+          392.0759733333333
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.deethanizer",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "solver": "MATRIX_INSIDE_OUT"
+    },
+    "primaryMetric": {
+      "score": 404.7595895333334,
+      "scoreError": 38.23567131943599,
+      "scoreConfidence": [
+        366.5239182138974,
+        442.9952608527694
+      ],
+      "scorePercentiles": {
+        "0.0": 394.20278716666667,
+        "50.0": 398.4229888333333,
+        "90.0": 428.274877,
+        "95.0": 428.274877,
+        "99.0": 428.274877,
+        "99.9": 428.274877,
+        "99.99": 428.274877,
+        "99.999": 428.274877,
+        "99.9999": 428.274877,
+        "100.0": 428.274877
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          414.0635282,
+          394.20278716666667,
+          396.63997366666666
+        ],
+        [
+          400.206004,
+          428.274877,
+          395.17036716666667
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.deethanizer",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "solver": "NEWTON"
+    },
+    "primaryMetric": {
+      "score": 359.8224826388889,
+      "scoreError": 24.515275662549445,
+      "scoreConfidence": [
+        335.30720697633944,
+        384.3377583014384
+      ],
+      "scorePercentiles": {
+        "0.0": 349.64918316666666,
+        "50.0": 360.7176791666667,
+        "90.0": 371.0615916666667,
+        "95.0": 371.0615916666667,
+        "99.0": 371.0615916666667,
+        "99.9": 371.0615916666667,
+        "99.99": 371.0615916666667,
+        "99.999": 371.0615916666667,
+        "99.9999": 371.0615916666667,
+        "100.0": 371.0615916666667
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          366.60304983333333,
+          358.27979366666665,
+          350.18571283333335
+        ],
+        [
+          371.0615916666667,
+          349.64918316666666,
+          363.1555646666667
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.deethanizer",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "solver": "NAPHTALI_SANDHOLM"
+    },
+    "primaryMetric": {
+      "score": 670.5204960416667,
+      "scoreError": 123.26169657172312,
+      "scoreConfidence": [
+        547.2587994699436,
+        793.7821926133897
+      ],
+      "scorePercentiles": {
+        "0.0": 616.401292,
+        "50.0": 667.2729672916666,
+        "90.0": 733.8230163333334,
+        "95.0": 733.8230163333334,
+        "99.0": 733.8230163333334,
+        "99.9": 733.8230163333334,
+        "99.99": 733.8230163333334,
+        "99.999": 733.8230163333334,
+        "99.9999": 733.8230163333334,
+        "100.0": 733.8230163333334
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          733.8230163333334,
+          684.1687393333333,
+          636.549327
+        ],
+        [
+          701.8034063333333,
+          650.37719525,
+          616.401292
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.deethanizer",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "solver": "MESH_RESIDUAL"
+    },
+    "primaryMetric": {
+      "score": 404.8926583055556,
+      "scoreError": 32.81878641747517,
+      "scoreConfidence": [
+        372.0738718880804,
+        437.71144472303075
+      ],
+      "scorePercentiles": {
+        "0.0": 391.14213133333334,
+        "50.0": 403.8697723,
+        "90.0": 424.7509898,
+        "95.0": 424.7509898,
+        "99.0": 424.7509898,
+        "99.9": 424.7509898,
+        "99.99": 424.7509898,
+        "99.999": 424.7509898,
+        "99.9999": 424.7509898,
+        "100.0": 424.7509898
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          405.4372844,
+          424.7509898,
+          396.2976545
+        ],
+        [
+          402.3022602,
+          409.4256296,
+          391.14213133333334
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.deethanizer",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "solver": "AUTO"
+    },
+    "primaryMetric": {
+      "score": 320.29056676190476,
+      "scoreError": 28.64194885516276,
+      "scoreConfidence": [
+        291.648617906742,
+        348.9325156170675
+      ],
+      "scorePercentiles": {
+        "0.0": 301.94127442857143,
+        "50.0": 321.65017850000004,
+        "90.0": 331.21155628571427,
+        "95.0": 331.21155628571427,
+        "99.0": 331.21155628571427,
+        "99.9": 331.21155628571427,
+        "99.99": 331.21155628571427,
+        "99.999": 331.21155628571427,
+        "99.9999": 331.21155628571427,
+        "100.0": 331.21155628571427
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          320.9505327142857,
+          317.6501037142857,
+          301.94127442857143
+        ],
+        [
+          327.64010914285717,
+          331.21155628571427,
+          322.3498242857143
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "deethanizer_10",
+      "solver": "DIRECT_SUBSTITUTION"
+    },
+    "primaryMetric": {
+      "score": 2529.533812666667,
+      "scoreError": 83.65926280523644,
+      "scoreConfidence": [
+        2445.8745498614308,
+        2613.1930754719033
+      ],
+      "scorePercentiles": {
+        "0.0": 2478.737152,
+        "50.0": 2541.3905395,
+        "90.0": 2554.810787,
+        "95.0": 2554.810787,
+        "99.0": 2554.810787,
+        "99.9": 2554.810787,
+        "99.99": 2554.810787,
+        "99.999": 2554.810787,
+        "99.9999": 2554.810787,
+        "100.0": 2554.810787
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          2554.810787,
+          2533.016142,
+          2478.737152
+        ],
+        [
+          2510.337606,
+          2549.764937,
+          2550.536252
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "deethanizer_10",
+      "solver": "INSIDE_OUT"
+    },
+    "primaryMetric": {
+      "score": 971.6755333055556,
+      "scoreError": 56.68580469818909,
+      "scoreConfidence": [
+        914.9897286073665,
+        1028.3613380037448
+      ],
+      "scorePercentiles": {
+        "0.0": 949.5174726666667,
+        "50.0": 969.5618096666667,
+        "90.0": 1002.9726405,
+        "95.0": 1002.9726405,
+        "99.0": 1002.9726405,
+        "99.9": 1002.9726405,
+        "99.99": 1002.9726405,
+        "99.999": 1002.9726405,
+        "99.9999": 1002.9726405,
+        "100.0": 1002.9726405
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          976.097798,
+          963.0258213333333,
+          949.5174726666667
+        ],
+        [
+          1002.9726405,
+          953.9513533333334,
+          984.488114
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "deethanizer_10",
+      "solver": "MATRIX_INSIDE_OUT"
+    },
+    "primaryMetric": {
+      "score": 961.3451295,
+      "scoreError": 72.07900816282944,
+      "scoreConfidence": [
+        889.2661213371705,
+        1033.4241376628295
+      ],
+      "scorePercentiles": {
+        "0.0": 932.955643,
+        "50.0": 961.4628238333332,
+        "90.0": 995.5194826666667,
+        "95.0": 995.5194826666667,
+        "99.0": 995.5194826666667,
+        "99.9": 995.5194826666667,
+        "99.99": 995.5194826666667,
+        "99.999": 995.5194826666667,
+        "99.9999": 995.5194826666667,
+        "100.0": 995.5194826666667
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          980.8730156666667,
+          995.5194826666667,
+          932.955643
+        ],
+        [
+          973.6195666666666,
+          949.306081,
+          935.796988
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "deethanizer_10",
+      "solver": "NEWTON"
+    },
+    "primaryMetric": {
+      "score": 876.5090293333333,
+      "scoreError": 81.40421669172406,
+      "scoreConfidence": [
+        795.1048126416092,
+        957.9132460250573
+      ],
+      "scorePercentiles": {
+        "0.0": 850.7915166666667,
+        "50.0": 862.4996401666667,
+        "90.0": 924.5494876666667,
+        "95.0": 924.5494876666667,
+        "99.0": 924.5494876666667,
+        "99.9": 924.5494876666667,
+        "99.99": 924.5494876666667,
+        "99.999": 924.5494876666667,
+        "99.9999": 924.5494876666667,
+        "100.0": 924.5494876666667
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          899.771146,
+          861.4835286666666,
+          850.7915166666667
+        ],
+        [
+          924.5494876666667,
+          863.5157516666667,
+          858.9427453333333
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "deethanizer_10",
+      "solver": "NAPHTALI_SANDHOLM"
+    },
+    "primaryMetric": {
+      "score": 4045.8472208333333,
+      "scoreError": 296.8476202414971,
+      "scoreConfidence": [
+        3748.999600591836,
+        4342.69484107483
+      ],
+      "scorePercentiles": {
+        "0.0": 3883.743373,
+        "50.0": 4035.6535605,
+        "90.0": 4211.660469,
+        "95.0": 4211.660469,
+        "99.0": 4211.660469,
+        "99.9": 4211.660469,
+        "99.99": 4211.660469,
+        "99.999": 4211.660469,
+        "99.9999": 4211.660469,
+        "100.0": 4211.660469
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          4025.368132,
+          4045.938989,
+          3883.743373
+        ],
+        [
+          4083.342443,
+          4211.660469,
+          4025.029919
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "deethanizer_10",
+      "solver": "MESH_RESIDUAL"
+    },
+    "primaryMetric": {
+      "score": 968.3901000833333,
+      "scoreError": 171.1243176269504,
+      "scoreConfidence": [
+        797.2657824563829,
+        1139.5144177102836
+      ],
+      "scorePercentiles": {
+        "0.0": 927.6878833333334,
+        "50.0": 940.1378609999999,
+        "90.0": 1086.9629525,
+        "95.0": 1086.9629525,
+        "99.0": 1086.9629525,
+        "99.9": 1086.9629525,
+        "99.99": 1086.9629525,
+        "99.999": 1086.9629525,
+        "99.9999": 1086.9629525,
+        "100.0": 1086.9629525
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          980.4166973333333,
+          945.0221203333333,
+          927.6878833333334
+        ],
+        [
+          1086.9629525,
+          935.2536016666667,
+          934.9973453333333
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "deethanizer_10",
+      "solver": "AUTO"
+    },
+    "primaryMetric": {
+      "score": 857.1052844444444,
+      "scoreError": 118.87737770476777,
+      "scoreConfidence": [
+        738.2279067396765,
+        975.9826621492122
+      ],
+      "scorePercentiles": {
+        "0.0": 815.4410216666666,
+        "50.0": 854.5865785000001,
+        "90.0": 931.2492466666666,
+        "95.0": 931.2492466666666,
+        "99.0": 931.2492466666666,
+        "99.9": 931.2492466666666,
+        "99.99": 931.2492466666666,
+        "99.999": 931.2492466666666,
+        "99.9999": 931.2492466666666,
+        "100.0": 931.2492466666666
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          931.2492466666666,
+          855.5094803333334,
+          815.4410216666666
+        ],
+        [
+          853.6636766666667,
+          869.4761543333333,
+          817.292127
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "depropanizer",
+      "solver": "DIRECT_SUBSTITUTION"
+    },
+    "primaryMetric": {
+      "score": 1261.242739,
+      "scoreError": 43.156273903280116,
+      "scoreConfidence": [
+        1218.0864650967198,
+        1304.3990129032802
+      ],
+      "scorePercentiles": {
+        "0.0": 1238.532571,
+        "50.0": 1266.2719105,
+        "90.0": 1276.3492135,
+        "95.0": 1276.3492135,
+        "99.0": 1276.3492135,
+        "99.9": 1276.3492135,
+        "99.99": 1276.3492135,
+        "99.999": 1276.3492135,
+        "99.9999": 1276.3492135,
+        "100.0": 1276.3492135
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          1273.887416,
+          1276.3492135,
+          1267.228931
+        ],
+        [
+          1265.31489,
+          1246.1434125,
+          1238.532571
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "depropanizer",
+      "solver": "INSIDE_OUT"
+    },
+    "primaryMetric": {
+      "score": 1548.4259467499999,
+      "scoreError": 208.4343735566544,
+      "scoreConfidence": [
+        1339.9915731933454,
+        1756.8603203066543
+      ],
+      "scorePercentiles": {
+        "0.0": 1482.2744025,
+        "50.0": 1515.6756022499999,
+        "90.0": 1670.194156,
+        "95.0": 1670.194156,
+        "99.0": 1670.194156,
+        "99.9": 1670.194156,
+        "99.99": 1670.194156,
+        "99.999": 1670.194156,
+        "99.9999": 1670.194156,
+        "100.0": 1670.194156
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          1608.272575,
+          1670.194156,
+          1482.2744025
+        ],
+        [
+          1498.4633425,
+          1505.726956,
+          1525.6242485
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "depropanizer",
+      "solver": "MATRIX_INSIDE_OUT"
+    },
+    "primaryMetric": {
+      "score": 1522.5197699999999,
+      "scoreError": 202.0383170767833,
+      "scoreConfidence": [
+        1320.4814529232167,
+        1724.558087076783
+      ],
+      "scorePercentiles": {
+        "0.0": 1454.560474,
+        "50.0": 1508.56304475,
+        "90.0": 1658.121855,
+        "95.0": 1658.121855,
+        "99.0": 1658.121855,
+        "99.9": 1658.121855,
+        "99.99": 1658.121855,
+        "99.999": 1658.121855,
+        "99.9999": 1658.121855,
+        "100.0": 1658.121855
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          1511.913165,
+          1454.560474,
+          1505.2129245
+        ],
+        [
+          1473.0956125,
+          1532.214589,
+          1658.121855
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "depropanizer",
+      "solver": "NEWTON"
+    },
+    "primaryMetric": {
+      "score": 1909.084737833333,
+      "scoreError": 312.391283934401,
+      "scoreConfidence": [
+        1596.6934538989321,
+        2221.476021767734
+      ],
+      "scorePercentiles": {
+        "0.0": 1761.2610845,
+        "50.0": 1914.95596075,
+        "90.0": 2038.571572,
+        "95.0": 2038.571572,
+        "99.0": 2038.571572,
+        "99.9": 2038.571572,
+        "99.99": 2038.571572,
+        "99.999": 2038.571572,
+        "99.9999": 2038.571572,
+        "100.0": 2038.571572
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          1878.7344865,
+          1810.601791,
+          1761.2610845
+        ],
+        [
+          2038.571572,
+          2014.162058,
+          1951.177435
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "depropanizer",
+      "solver": "NAPHTALI_SANDHOLM"
+    },
+    "primaryMetric": {
+      "score": 236.41527472824075,
+      "scoreError": 33.20028635002758,
+      "scoreConfidence": [
+        203.21498837821315,
+        269.61556107826834
+      ],
+      "scorePercentiles": {
+        "0.0": 220.5105938,
+        "50.0": 240.54977305555553,
+        "90.0": 250.514918125,
+        "95.0": 250.514918125,
+        "99.0": 250.514918125,
+        "99.9": 250.514918125,
+        "99.99": 250.514918125,
+        "99.999": 250.514918125,
+        "99.9999": 250.514918125,
+        "100.0": 250.514918125
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          250.514918125,
+          240.91678477777776,
+          220.5105938
+        ],
+        [
+          243.02621177777777,
+          240.18276133333333,
+          223.34037855555556
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "depropanizer",
+      "solver": "MESH_RESIDUAL"
+    },
+    "primaryMetric": {
+      "score": 70.02545721555653,
+      "scoreError": 6.156496694572682,
+      "scoreConfidence": [
+        63.86896052098385,
+        76.18195391012921
+      ],
+      "scorePercentiles": {
+        "0.0": 66.47654670967742,
+        "50.0": 70.42396436206897,
+        "90.0": 72.02237521428572,
+        "95.0": 72.02237521428572,
+        "99.0": 72.02237521428572,
+        "99.9": 72.02237521428572,
+        "99.99": 72.02237521428572,
+        "99.999": 72.02237521428572,
+        "99.9999": 72.02237521428572,
+        "100.0": 72.02237521428572
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          72.00796817857143,
+          69.48505386206897,
+          71.36287486206896
+        ],
+        [
+          72.02237521428572,
+          66.47654670967742,
+          68.79792446666667
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "depropanizer",
+      "solver": "AUTO"
+    },
+    "primaryMetric": {
+      "score": 1490.0026148333334,
+      "scoreError": 82.96868542437136,
+      "scoreConfidence": [
+        1407.033929408962,
+        1572.9713002577048
+      ],
+      "scorePercentiles": {
+        "0.0": 1469.206549,
+        "50.0": 1483.77671075,
+        "90.0": 1548.4092915,
+        "95.0": 1548.4092915,
+        "99.0": 1548.4092915,
+        "99.9": 1548.4092915,
+        "99.99": 1548.4092915,
+        "99.999": 1548.4092915,
+        "99.9999": 1548.4092915,
+        "100.0": 1548.4092915
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          1548.4092915,
+          1469.206549,
+          1485.6296015
+        ],
+        [
+          1482.265334,
+          1469.2168255,
+          1485.2880875
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "debutanizer",
+      "solver": "DIRECT_SUBSTITUTION"
+    },
+    "primaryMetric": {
+      "score": 5226.253688333333,
+      "scoreError": 183.7775890995453,
+      "scoreConfidence": [
+        5042.476099233788,
+        5410.031277432879
+      ],
+      "scorePercentiles": {
+        "0.0": 5107.670071,
+        "50.0": 5234.7825185,
+        "90.0": 5291.027505,
+        "95.0": 5291.027505,
+        "99.0": 5291.027505,
+        "99.9": 5291.027505,
+        "99.99": 5291.027505,
+        "99.999": 5291.027505,
+        "99.9999": 5291.027505,
+        "100.0": 5291.027505
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          5291.027505,
+          5107.670071,
+          5212.885596
+        ],
+        [
+          5276.373921,
+          5220.972159,
+          5248.592878
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "debutanizer",
+      "solver": "NAPHTALI_SANDHOLM"
+    },
+    "primaryMetric": {
+      "score": 638.0878961666666,
+      "scoreError": 72.47309422632279,
+      "scoreConfidence": [
+        565.6148019403438,
+        710.5609903929894
+      ],
+      "scorePercentiles": {
+        "0.0": 616.936499,
+        "50.0": 629.739412625,
+        "90.0": 685.043089,
+        "95.0": 685.043089,
+        "99.0": 685.043089,
+        "99.9": 685.043089,
+        "99.99": 685.043089,
+        "99.999": 685.043089,
+        "99.9999": 685.043089,
+        "100.0": 685.043089
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          685.043089,
+          637.3784145,
+          619.57067675
+        ],
+        [
+          647.498287,
+          622.10041075,
+          616.936499
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "debutanizer",
+      "solver": "MESH_RESIDUAL"
+    },
+    "primaryMetric": {
+      "score": 48270.085270999996,
+      "scoreError": 1144.7918608208442,
+      "scoreConfidence": [
+        47125.293410179154,
+        49414.87713182084
+      ],
+      "scorePercentiles": {
+        "0.0": 47614.805277,
+        "50.0": 48302.8635225,
+        "90.0": 48686.449797,
+        "95.0": 48686.449797,
+        "99.0": 48686.449797,
+        "99.9": 48686.449797,
+        "99.99": 48686.449797,
+        "99.999": 48686.449797,
+        "99.9999": 48686.449797,
+        "100.0": 48686.449797
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          48644.711211,
+          48686.449797,
+          47614.805277
+        ],
+        [
+          48457.074282,
+          48068.818296,
+          48148.652763
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "debutanizer",
+      "solver": "AUTO"
+    },
+    "primaryMetric": {
+      "score": 101459.67979149999,
+      "scoreError": 2870.1253494584225,
+      "scoreConfidence": [
+        98589.55444204157,
+        104329.80514095841
+      ],
+      "scorePercentiles": {
+        "0.0": 100146.452746,
+        "50.0": 101214.73738899999,
+        "90.0": 102955.420109,
+        "95.0": 102955.420109,
+        "99.0": 102955.420109,
+        "99.9": 102955.420109,
+        "99.99": 102955.420109,
+        "99.999": 102955.420109,
+        "99.9999": 102955.420109,
+        "100.0": 102955.420109
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          102955.420109,
+          101445.502948,
+          102321.308371
+        ],
+        [
+          100146.452746,
+          100983.97183,
+          100905.422745
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "lean_demethanizer",
+      "solver": "DIRECT_SUBSTITUTION"
+    },
+    "primaryMetric": {
+      "score": 155.85933856501833,
+      "scoreError": 10.641633267636204,
+      "scoreConfidence": [
+        145.21770529738214,
+        166.50097183265453
+      ],
+      "scorePercentiles": {
+        "0.0": 151.62696642857142,
+        "50.0": 155.42347384615385,
+        "90.0": 160.3549133076923,
+        "95.0": 160.3549133076923,
+        "99.0": 160.3549133076923,
+        "99.9": 160.3549133076923,
+        "99.99": 160.3549133076923,
+        "99.999": 160.3549133076923,
+        "99.9999": 160.3549133076923,
+        "100.0": 160.3549133076923
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          155.77060761538462,
+          152.0968225,
+          160.3549133076923
+        ],
+        [
+          160.23038146153846,
+          155.0763400769231,
+          151.62696642857142
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "lean_demethanizer",
+      "solver": "INSIDE_OUT"
+    },
+    "primaryMetric": {
+      "score": 197.4179708212121,
+      "scoreError": 35.18199872772489,
+      "scoreConfidence": [
+        162.2359720934872,
+        232.599969548937
+      ],
+      "scorePercentiles": {
+        "0.0": 184.20080727272727,
+        "50.0": 196.14427727272727,
+        "90.0": 211.9718151,
+        "95.0": 211.9718151,
+        "99.0": 211.9718151,
+        "99.9": 211.9718151,
+        "99.99": 211.9718151,
+        "99.999": 211.9718151,
+        "99.9999": 211.9718151,
+        "100.0": 211.9718151
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          190.58340054545454,
+          184.20080727272727,
+          185.0867739090909
+        ],
+        [
+          211.9718151,
+          210.9598741,
+          201.705154
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "lean_demethanizer",
+      "solver": "MATRIX_INSIDE_OUT"
+    },
+    "primaryMetric": {
+      "score": 189.52506812121212,
+      "scoreError": 11.973897195264229,
+      "scoreConfidence": [
+        177.55117092594787,
+        201.49896531647636
+      ],
+      "scorePercentiles": {
+        "0.0": 184.523672,
+        "50.0": 188.68135818181815,
+        "90.0": 195.27974527272727,
+        "95.0": 195.27974527272727,
+        "99.0": 195.27974527272727,
+        "99.9": 195.27974527272727,
+        "99.99": 195.27974527272727,
+        "99.999": 195.27974527272727,
+        "99.9999": 195.27974527272727,
+        "100.0": 195.27974527272727
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          190.133707,
+          195.27974527272727,
+          186.3209050909091
+        ],
+        [
+          193.66337,
+          187.22900936363635,
+          184.523672
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "lean_demethanizer",
+      "solver": "NEWTON"
+    },
+    "primaryMetric": {
+      "score": 170.22189706730768,
+      "scoreError": 30.34431042547572,
+      "scoreConfidence": [
+        139.87758664183195,
+        200.5662074927834
+      ],
+      "scorePercentiles": {
+        "0.0": 155.73258084615384,
+        "50.0": 176.01487495833334,
+        "90.0": 178.75887283333333,
+        "95.0": 178.75887283333333,
+        "99.0": 178.75887283333333,
+        "99.9": 178.75887283333333,
+        "99.99": 178.75887283333333,
+        "99.999": 178.75887283333333,
+        "99.9999": 178.75887283333333,
+        "100.0": 178.75887283333333
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          177.8845005,
+          178.75887283333333,
+          155.73258084615384
+        ],
+        [
+          156.9256783076923,
+          176.14866258333333,
+          175.88108733333334
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "lean_demethanizer",
+      "solver": "NAPHTALI_SANDHOLM"
+    },
+    "primaryMetric": {
+      "score": 299.6119234613095,
+      "scoreError": 43.95503239575173,
+      "scoreConfidence": [
+        255.65689106555777,
+        343.56695585706126
+      ],
+      "scorePercentiles": {
+        "0.0": 283.812516,
+        "50.0": 297.67853514285713,
+        "90.0": 324.1554697142857,
+        "95.0": 324.1554697142857,
+        "99.0": 324.1554697142857,
+        "99.9": 324.1554697142857,
+        "99.99": 324.1554697142857,
+        "99.999": 324.1554697142857,
+        "99.9999": 324.1554697142857,
+        "100.0": 324.1554697142857
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          324.1554697142857,
+          302.5282794285714,
+          283.812516
+        ],
+        [
+          309.62470014285714,
+          292.82879085714285,
+          284.721784625
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "lean_demethanizer",
+      "solver": "MESH_RESIDUAL"
+    },
+    "primaryMetric": {
+      "score": 199.60618151363636,
+      "scoreError": 26.93057320867599,
+      "scoreConfidence": [
+        172.67560830496038,
+        226.53675472231234
+      ],
+      "scorePercentiles": {
+        "0.0": 189.09427327272726,
+        "50.0": 198.26468871818182,
+        "90.0": 213.6217658,
+        "95.0": 213.6217658,
+        "99.0": 213.6217658,
+        "99.9": 213.6217658,
+        "99.99": 213.6217658,
+        "99.999": 213.6217658,
+        "99.9999": 213.6217658,
+        "100.0": 213.6217658
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          192.89857663636363,
+          192.38803427272728,
+          189.09427327272726
+        ],
+        [
+          206.0036383,
+          213.6217658,
+          203.6308008
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.DistillationSolverBenchmark.representativeColumn",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "caseName": "lean_demethanizer",
+      "solver": "AUTO"
+    },
+    "primaryMetric": {
+      "score": 158.26861162881565,
+      "scoreError": 23.36044525569896,
+      "scoreConfidence": [
+        134.9081663731167,
+        181.6290568845146
+      ],
+      "scorePercentiles": {
+        "0.0": 149.97786707142856,
+        "50.0": 156.03948606593406,
+        "90.0": 171.83629083333332,
+        "95.0": 171.83629083333332,
+        "99.0": 171.83629083333332,
+        "99.9": 171.83629083333332,
+        "99.99": 171.83629083333332,
+        "99.999": 171.83629083333332,
+        "99.9999": 171.83629083333332,
+        "100.0": 171.83629083333332
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          164.29752730769232,
+          151.42101242857143,
+          155.3333242857143
+        ],
+        [
+          171.83629083333332,
+          156.74564784615384,
+          149.97786707142856
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.compressorsParallel",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 6.64534833199732,
+      "scoreError": 0.7122938765978933,
+      "scoreConfidence": [
+        5.933054455399426,
+        7.357642208595213
+      ],
+      "scorePercentiles": {
+        "0.0": 6.385566124203821,
+        "50.0": 6.623889117608158,
+        "90.0": 7.019040733333333,
+        "95.0": 7.019040733333333,
+        "99.0": 7.019040733333333,
+        "99.9": 7.019040733333333,
+        "99.99": 7.019040733333333,
+        "99.999": 7.019040733333333,
+        "99.9999": 7.019040733333333,
+        "100.0": 7.019040733333333
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          6.532599211726384,
+          7.019040733333333,
+          6.391487882165605
+        ],
+        [
+          6.715179023489933,
+          6.828217017064847,
+          6.385566124203821
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.compressorsSerial",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 15.283227041621252,
+      "scoreError": 1.1966918792058598,
+      "scoreConfidence": [
+        14.086535162415393,
+        16.479918920827114
+      ],
+      "scorePercentiles": {
+        "0.0": 14.978459402985075,
+        "50.0": 15.064664308270675,
+        "90.0": 16.060446896,
+        "95.0": 16.060446896,
+        "99.0": 16.060446896,
+        "99.9": 16.060446896,
+        "99.99": 16.060446896,
+        "99.999": 16.060446896,
+        "99.9999": 16.060446896,
+        "100.0": 16.060446896
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          15.079584007518797,
+          15.507455356589148,
+          15.049744609022556
+        ],
+        [
+          16.060446896,
+          15.02367197761194,
+          14.978459402985075
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.framework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "false",
+      "trainCount": "1"
+    },
+    "primaryMetric": {
+      "score": 3.279343390440854,
+      "scoreError": 0.1947253706223952,
+      "scoreConfidence": [
+        3.084618019818459,
+        3.4740687610632492
+      ],
+      "scorePercentiles": {
+        "0.0": 3.230102764516129,
+        "50.0": 3.2480756520080405,
+        "90.0": 3.4102495519591143,
+        "95.0": 3.4102495519591143,
+        "99.0": 3.4102495519591143,
+        "99.9": 3.4102495519591143,
+        "99.99": 3.4102495519591143,
+        "99.999": 3.4102495519591143,
+        "99.9999": 3.4102495519591143,
+        "100.0": 3.4102495519591143
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          3.3041589240924094,
+          3.2353977980613893,
+          3.230102764516129
+        ],
+        [
+          3.252912577922078,
+          3.2432387260940034,
+          3.4102495519591143
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.framework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "false",
+      "trainCount": "4"
+    },
+    "primaryMetric": {
+      "score": 13.596663298634637,
+      "scoreError": 1.8162774552366416,
+      "scoreConfidence": [
+        11.780385843397994,
+        15.412940753871279
+      ],
+      "scorePercentiles": {
+        "0.0": 13.066073123376624,
+        "50.0": 13.454677482858044,
+        "90.0": 14.787754889705882,
+        "95.0": 14.787754889705882,
+        "99.0": 14.787754889705882,
+        "99.9": 14.787754889705882,
+        "99.99": 14.787754889705882,
+        "99.999": 14.787754889705882,
+        "99.9999": 14.787754889705882,
+        "100.0": 14.787754889705882
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          13.735434198630138,
+          13.081362614379085,
+          13.066073123376624
+        ],
+        [
+          13.264608509933774,
+          13.644746455782313,
+          14.787754889705882
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.framework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "false",
+      "trainCount": "8"
+    },
+    "primaryMetric": {
+      "score": 27.10903251385984,
+      "scoreError": 2.3096746414901608,
+      "scoreConfidence": [
+        24.79935787236968,
+        29.418707155350003
+      ],
+      "scorePercentiles": {
+        "0.0": 25.993496896103895,
+        "50.0": 27.42968955997779,
+        "90.0": 27.84735138888889,
+        "95.0": 27.84735138888889,
+        "99.0": 27.84735138888889,
+        "99.9": 27.84735138888889,
+        "99.99": 27.84735138888889,
+        "99.999": 27.84735138888889,
+        "99.9999": 27.84735138888889,
+        "100.0": 27.84735138888889
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          27.797437444444444,
+          25.993496896103895,
+          27.341155243243243
+        ],
+        [
+          27.84735138888889,
+          27.51822387671233,
+          26.156530233766233
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.framework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "true",
+      "trainCount": "1"
+    },
+    "primaryMetric": {
+      "score": 0.0589198020220127,
+      "scoreError": 0.0010665291284905666,
+      "scoreConfidence": [
+        0.05785327289352213,
+        0.059986331150503266
+      ],
+      "scorePercentiles": {
+        "0.0": 0.05850589981571942,
+        "50.0": 0.05893188809998143,
+        "90.0": 0.059489130152876095,
+        "95.0": 0.059489130152876095,
+        "99.0": 0.059489130152876095,
+        "99.9": 0.059489130152876095,
+        "99.99": 0.059489130152876095,
+        "99.999": 0.059489130152876095,
+        "99.9999": 0.059489130152876095,
+        "100.0": 0.059489130152876095
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.05850589981571942,
+          0.05850729584344926,
+          0.0588923744368872
+        ],
+        [
+          0.059489130152876095,
+          0.05915271012006861,
+          0.05897140176307565
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.framework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "true",
+      "trainCount": "4"
+    },
+    "primaryMetric": {
+      "score": 0.1746282580592405,
+      "scoreError": 0.011694066774959202,
+      "scoreConfidence": [
+        0.1629341912842813,
+        0.18632232483419972
+      ],
+      "scorePercentiles": {
+        "0.0": 0.1695619524415056,
+        "50.0": 0.17472339287656685,
+        "90.0": 0.18080748856548856,
+        "95.0": 0.18080748856548856,
+        "99.0": 0.18080748856548856,
+        "99.9": 0.18080748856548856,
+        "99.99": 0.18080748856548856,
+        "99.999": 0.18080748856548856,
+        "99.9999": 0.18080748856548856,
+        "100.0": 0.18080748856548856
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.1695619524415056,
+          0.1711967697706265,
+          0.17675655182468852
+        ],
+        [
+          0.17656463615500045,
+          0.18080748856548856,
+          0.17288214959813328
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.framework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "true",
+      "trainCount": "8"
+    },
+    "primaryMetric": {
+      "score": 0.29474490175922674,
+      "scoreError": 0.008202955300516762,
+      "scoreConfidence": [
+        0.28654194645871,
+        0.3029478570597435
+      ],
+      "scorePercentiles": {
+        "0.0": 0.2895372490953828,
+        "50.0": 0.2952652147342927,
+        "90.0": 0.29741760600654177,
+        "95.0": 0.29741760600654177,
+        "99.0": 0.29741760600654177,
+        "99.9": 0.29741760600654177,
+        "99.99": 0.29741760600654177,
+        "99.999": 0.29741760600654177,
+        "99.9999": 0.29741760600654177,
+        "100.0": 0.29741760600654177
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.2895372490953828,
+          0.29613520858623243,
+          0.29741760600654177
+        ],
+        [
+          0.2938563982664904,
+          0.29712772771836005,
+          0.2943952208823529
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.profiledFramework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "false",
+      "trainCount": "1"
+    },
+    "primaryMetric": {
+      "score": 3.3762672405725955,
+      "scoreError": 0.14527942913843983,
+      "scoreConfidence": [
+        3.2309878114341557,
+        3.5215466697110354
+      ],
+      "scorePercentiles": {
+        "0.0": 3.285639934318555,
+        "50.0": 3.38640762373453,
+        "90.0": 3.429171017123288,
+        "95.0": 3.429171017123288,
+        "99.0": 3.429171017123288,
+        "99.9": 3.429171017123288,
+        "99.99": 3.429171017123288,
+        "99.999": 3.429171017123288,
+        "99.9999": 3.429171017123288,
+        "100.0": 3.429171017123288
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          3.3536732462311556,
+          3.3930845830508476,
+          3.285639934318555
+        ],
+        [
+          3.4163039982935155,
+          3.3797306644182123,
+          3.429171017123288
+        ]
+      ]
+    },
+    "secondaryMetrics": {
+      "compressorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "compressorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "runs": {
+        "score": 3559.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          3559.0,
+          3559.0
+        ],
+        "scorePercentiles": {
+          "0.0": 584.0,
+          "50.0": 591.5,
+          "90.0": 609.0,
+          "95.0": 609.0,
+          "99.0": 609.0,
+          "99.9": 609.0,
+          "99.99": 609.0,
+          "99.999": 609.0,
+          "99.9999": 609.0,
+          "100.0": 609.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            597.0,
+            590.0,
+            609.0
+          ],
+          [
+            586.0,
+            593.0,
+            584.0
+          ]
+        ]
+      },
+      "separatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "separatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "wallNanos": {
+        "score": 11968216145.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          11968216145.0,
+          11968216145.0
+        ],
+        "scorePercentiles": {
+          "0.0": 1992403141.0,
+          "50.0": 1994276598.5,
+          "90.0": 1997580054.0,
+          "95.0": 1997580054.0,
+          "99.0": 1997580054.0,
+          "99.9": 1997580054.0,
+          "99.99": 1997580054.0,
+          "99.999": 1997580054.0,
+          "99.9999": 1997580054.0,
+          "100.0": 1997580054.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            1994190754.0,
+            1995625286.0,
+            1992403141.0
+          ],
+          [
+            1994054467.0,
+            1997580054.0,
+            1994362443.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.profiledFramework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "false",
+      "trainCount": "4"
+    },
+    "primaryMetric": {
+      "score": 13.43220101195102,
+      "scoreError": 0.3457265309996408,
+      "scoreConfidence": [
+        13.086474480951379,
+        13.777927542950662
+      ],
+      "scorePercentiles": {
+        "0.0": 13.185926105263158,
+        "50.0": 13.468227416107382,
+        "90.0": 13.51700868456376,
+        "95.0": 13.51700868456376,
+        "99.0": 13.51700868456376,
+        "99.9": 13.51700868456376,
+        "99.99": 13.51700868456376,
+        "99.999": 13.51700868456376,
+        "99.9999": 13.51700868456376,
+        "100.0": 13.51700868456376
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          13.449846704697986,
+          13.503969744966444,
+          13.51700868456376
+        ],
+        [
+          13.475291362416108,
+          13.461163469798658,
+          13.185926105263158
+        ]
+      ]
+    },
+    "secondaryMetrics": {
+      "compressorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "compressorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "runs": {
+        "score": 897.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          897.0,
+          897.0
+        ],
+        "scorePercentiles": {
+          "0.0": 149.0,
+          "50.0": 149.0,
+          "90.0": 152.0,
+          "95.0": 152.0,
+          "99.0": 152.0,
+          "99.9": 152.0,
+          "99.99": 152.0,
+          "99.999": 152.0,
+          "99.9999": 152.0,
+          "100.0": 152.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            149.0,
+            149.0,
+            149.0
+          ],
+          [
+            149.0,
+            149.0,
+            152.0
+          ]
+        ]
+      },
+      "separatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "separatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "wallNanos": {
+        "score": 12022124541.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          12022124541.0,
+          12022124541.0
+        ],
+        "scorePercentiles": {
+          "0.0": 1998732392.0,
+          "50.0": 2001937751.0,
+          "90.0": 2010710018.0,
+          "95.0": 2010710018.0,
+          "99.0": 2010710018.0,
+          "99.9": 2010710018.0,
+          "99.99": 2010710018.0,
+          "99.999": 2010710018.0,
+          "99.9999": 2010710018.0,
+          "100.0": 2010710018.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            1998732392.0,
+            2007626168.0,
+            2010710018.0
+          ],
+          [
+            2002361416.0,
+            2001514086.0,
+            2001180461.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.profiledFramework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "false",
+      "trainCount": "8"
+    },
+    "primaryMetric": {
+      "score": 28.120162215461363,
+      "scoreError": 4.442938208375176,
+      "scoreConfidence": [
+        23.67722400708619,
+        32.56310042383654
+      ],
+      "scorePercentiles": {
+        "0.0": 26.544698118421053,
+        "50.0": 27.57219971433934,
+        "90.0": 30.341419606060605,
+        "95.0": 30.341419606060605,
+        "99.0": 30.341419606060605,
+        "99.9": 30.341419606060605,
+        "99.99": 30.341419606060605,
+        "99.999": 30.341419606060605,
+        "99.9999": 30.341419606060605,
+        "100.0": 30.341419606060605
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          26.544698118421053,
+          29.817972352941176,
+          30.341419606060605
+        ],
+        [
+          26.872483786666667,
+          27.790914861111112,
+          27.353484567567566
+        ]
+      ]
+    },
+    "secondaryMetrics": {
+      "compressorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "compressorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "runs": {
+        "score": 431.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          431.0,
+          431.0
+        ],
+        "scorePercentiles": {
+          "0.0": 66.0,
+          "50.0": 73.0,
+          "90.0": 76.0,
+          "95.0": 76.0,
+          "99.0": 76.0,
+          "99.9": 76.0,
+          "99.99": 76.0,
+          "99.999": 76.0,
+          "99.9999": 76.0,
+          "100.0": 76.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            76.0,
+            68.0,
+            66.0
+          ],
+          [
+            75.0,
+            72.0,
+            74.0
+          ]
+        ]
+      },
+      "separatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "separatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "wallNanos": {
+        "score": 12060936492.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          12060936492.0,
+          12060936492.0
+        ],
+        "scorePercentiles": {
+          "0.0": 1996548300.0,
+          "50.0": 2012681436.0,
+          "90.0": 2020163294.0,
+          "95.0": 2020163294.0,
+          "99.0": 2020163294.0,
+          "99.9": 2020163294.0,
+          "99.99": 2020163294.0,
+          "99.999": 2020163294.0,
+          "99.9999": 2020163294.0,
+          "100.0": 2020163294.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            2013704184.0,
+            2019330927.0,
+            1999531099.0
+          ],
+          [
+            2011658688.0,
+            1996548300.0,
+            2020163294.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.profiledFramework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "true",
+      "trainCount": "1"
+    },
+    "primaryMetric": {
+      "score": 0.05908754936353603,
+      "scoreError": 0.0019851097432459844,
+      "scoreConfidence": [
+        0.057102439620290046,
+        0.061072659106782015
+      ],
+      "scorePercentiles": {
+        "0.0": 0.05779648449735603,
+        "50.0": 0.059199702423263965,
+        "90.0": 0.05985178856339208,
+        "95.0": 0.05985178856339208,
+        "99.0": 0.05985178856339208,
+        "99.9": 0.05985178856339208,
+        "99.99": 0.05985178856339208,
+        "99.999": 0.05985178856339208,
+        "99.9999": 0.05985178856339208,
+        "100.0": 0.05985178856339208
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.058956639520146195,
+          0.05952097875379397,
+          0.05779648449735603
+        ],
+        [
+          0.05931063595658878,
+          0.05908876888993915,
+          0.05985178856339208
+        ]
+      ]
+    },
+    "secondaryMetrics": {
+      "compressorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "compressorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "runs": {
+        "score": 203137.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          203137.0,
+          203137.0
+        ],
+        "scorePercentiles": {
+          "0.0": 33419.0,
+          "50.0": 33789.0,
+          "90.0": 34607.0,
+          "95.0": 34607.0,
+          "99.0": 34607.0,
+          "99.9": 34607.0,
+          "99.99": 34607.0,
+          "99.999": 34607.0,
+          "99.9999": 34607.0,
+          "100.0": 34607.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            33927.0,
+            33606.0,
+            34607.0
+          ],
+          [
+            33724.0,
+            33854.0,
+            33419.0
+          ]
+        ]
+      },
+      "separatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "separatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "wallNanos": {
+        "score": 11772988121.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          11772988121.0,
+          11772988121.0
+        ],
+        "scorePercentiles": {
+          "0.0": 1960489048.0,
+          "50.0": 1962574549.0,
+          "90.0": 1963268888.0,
+          "95.0": 1963268888.0,
+          "99.0": 1963268888.0,
+          "99.9": 1963268888.0,
+          "99.99": 1963268888.0,
+          "99.999": 1963268888.0,
+          "99.9999": 1963268888.0,
+          "100.0": 1963268888.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            1962412435.0,
+            1961147276.0,
+            1962933811.0
+          ],
+          [
+            1960489048.0,
+            1963268888.0,
+            1962736663.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.profiledFramework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "true",
+      "trainCount": "4"
+    },
+    "primaryMetric": {
+      "score": 0.17680859766748813,
+      "scoreError": 0.007293017821877773,
+      "scoreConfidence": [
+        0.16951557984561036,
+        0.1841016154893659
+      ],
+      "scorePercentiles": {
+        "0.0": 0.17336672846247184,
+        "50.0": 0.17648887175522687,
+        "90.0": 0.18052819711191337,
+        "95.0": 0.18052819711191337,
+        "99.0": 0.18052819711191337,
+        "99.9": 0.18052819711191337,
+        "99.99": 0.18052819711191337,
+        "99.999": 0.18052819711191337,
+        "99.9999": 0.18052819711191337,
+        "100.0": 0.18052819711191337
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.17863042730844794,
+          0.18052819711191337,
+          0.177602977179897
+        ],
+        [
+          0.17336672846247184,
+          0.17537476633055676,
+          0.17534848961164198
+        ]
+      ]
+    },
+    "secondaryMetrics": {
+      "compressorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "compressorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "runs": {
+        "score": 67890.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          67890.0,
+          67890.0
+        ],
+        "scorePercentiles": {
+          "0.0": 11080.0,
+          "50.0": 11333.5,
+          "90.0": 11538.0,
+          "95.0": 11538.0,
+          "99.0": 11538.0,
+          "99.9": 11538.0,
+          "99.99": 11538.0,
+          "99.999": 11538.0,
+          "99.9999": 11538.0,
+          "100.0": 11538.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            11198.0,
+            11080.0,
+            11262.0
+          ],
+          [
+            11538.0,
+            11405.0,
+            11407.0
+          ]
+        ]
+      },
+      "separatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "separatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "wallNanos": {
+        "score": 11302288351.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          11302288351.0,
+          11302288351.0
+        ],
+        "scorePercentiles": {
+          "0.0": 1879676282.0,
+          "50.0": 1883339913.0,
+          "90.0": 1888415465.0,
+          "95.0": 1888415465.0,
+          "99.0": 1888415465.0,
+          "99.9": 1888415465.0,
+          "99.99": 1888415465.0,
+          "99.999": 1888415465.0,
+          "99.9999": 1888415465.0,
+          "100.0": 1888415465.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            1888415465.0,
+            1886262756.0,
+            1887134639.0
+          ],
+          [
+            1880382139.0,
+            1879676282.0,
+            1880417070.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.IndependentTrainsBenchmark.profiledFramework",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "optimized": "true",
+      "trainCount": "8"
+    },
+    "primaryMetric": {
+      "score": 0.29216005395997097,
+      "scoreError": 0.006685953018081725,
+      "scoreConfidence": [
+        0.28547410094188924,
+        0.2988460069780527
+      ],
+      "scorePercentiles": {
+        "0.0": 0.2891698239375542,
+        "50.0": 0.2914928375816588,
+        "90.0": 0.2950584865781711,
+        "95.0": 0.2950584865781711,
+        "99.0": 0.2950584865781711,
+        "99.9": 0.2950584865781711,
+        "99.99": 0.2950584865781711,
+        "99.999": 0.2950584865781711,
+        "99.9999": 0.2950584865781711,
+        "100.0": 0.2950584865781711
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.29117598369723435,
+          0.29499133343164724,
+          0.29180969146608315
+        ],
+        [
+          0.29075500464913556,
+          0.2950584865781711,
+          0.2891698239375542
+        ]
+      ]
+    },
+    "secondaryMetrics": {
+      "compressorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "compressorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "coolerNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "heaterNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "runs": {
+        "score": 41087.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          41087.0,
+          41087.0
+        ],
+        "scorePercentiles": {
+          "0.0": 6780.0,
+          "50.0": 6862.5,
+          "90.0": 6918.0,
+          "95.0": 6918.0,
+          "99.0": 6918.0,
+          "99.9": 6918.0,
+          "99.99": 6918.0,
+          "99.999": 6918.0,
+          "99.9999": 6918.0,
+          "100.0": 6918.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            6870.0,
+            6781.0,
+            6855.0
+          ],
+          [
+            6883.0,
+            6780.0,
+            6918.0
+          ]
+        ]
+      },
+      "separatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "separatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "streamNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "threePhaseSeparatorNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitCalls": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "unitNanos": {
+        "score": 0.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          0.0,
+          0.0
+        ],
+        "scorePercentiles": {
+          "0.0": 0.0,
+          "50.0": 0.0,
+          "90.0": 0.0,
+          "95.0": 0.0,
+          "99.0": 0.0,
+          "99.9": 0.0,
+          "99.99": 0.0,
+          "99.999": 0.0,
+          "99.9999": 0.0,
+          "100.0": 0.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "wallNanos": {
+        "score": 11284702699.0,
+        "scoreError": "NaN",
+        "scoreConfidence": [
+          11284702699.0,
+          11284702699.0
+        ],
+        "scorePercentiles": {
+          "0.0": 1878710732.0,
+          "50.0": 1880812572.5,
+          "90.0": 1882514551.0,
+          "95.0": 1882514551.0,
+          "99.0": 1882514551.0,
+          "99.9": 1882514551.0,
+          "99.99": 1882514551.0,
+          "99.999": 1882514551.0,
+          "99.9999": 1882514551.0,
+          "100.0": 1882514551.0
+        },
+        "scoreUnit": "#",
+        "rawData": [
+          [
+            1878710732.0,
+            1879413672.0,
+            1879797696.0
+          ],
+          [
+            1881827449.0,
+            1882514551.0,
+            1882438599.0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.LargeProcessModelBenchmark.coldStartBuildRunReport",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 34932.154617333326,
+      "scoreError": 920.3459346259339,
+      "scoreConfidence": [
+        34011.80868270739,
+        35852.50055195926
+      ],
+      "scorePercentiles": {
+        "0.0": 34429.222576,
+        "50.0": 34927.927137000006,
+        "90.0": 35306.670147,
+        "95.0": 35306.670147,
+        "99.0": 35306.670147,
+        "99.9": 35306.670147,
+        "99.99": 35306.670147,
+        "99.999": 35306.670147,
+        "99.9999": 35306.670147,
+        "100.0": 35306.670147
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          34886.093996,
+          34743.214283,
+          34429.222576
+        ],
+        [
+          34969.760278,
+          35306.670147,
+          35257.966424
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.LargeProcessModelBenchmark.rerunAfterRateChange",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 4018.090995166667,
+      "scoreError": 3081.49780871692,
+      "scoreConfidence": [
+        936.593186449747,
+        7099.588803883587
+      ],
+      "scorePercentiles": {
+        "0.0": 2932.023966,
+        "50.0": 3748.9955995,
+        "90.0": 5484.775491,
+        "95.0": 5484.775491,
+        "99.0": 5484.775491,
+        "99.9": 5484.775491,
+        "99.99": 5484.775491,
+        "99.999": 5484.775491,
+        "99.9999": 5484.775491,
+        "100.0": 5484.775491
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          5220.874081,
+          2972.881234,
+          3856.549563
+        ],
+        [
+          5484.775491,
+          2932.023966,
+          3641.441636
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.process.TEGprocess.testTEGprocess",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 1463.1629770833333,
+      "scoreError": 163.59507543109083,
+      "scoreConfidence": [
+        1299.5679016522424,
+        1626.7580525144242
+      ],
+      "scorePercentiles": {
+        "0.0": 1415.1483555,
+        "50.0": 1454.13457675,
+        "90.0": 1573.1117445,
+        "95.0": 1573.1117445,
+        "99.0": 1573.1117445,
+        "99.9": 1573.1117445,
+        "99.99": 1573.1117445,
+        "99.999": 1573.1117445,
+        "99.9999": 1573.1117445,
+        "100.0": 1573.1117445
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          1445.8005555,
+          1467.290096,
+          1462.468598
+        ],
+        [
+          1573.1117445,
+          1415.158513,
+          1415.1483555
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.thermo.InterfacialTensionBenchmark.gasOilSurfaceTension",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "model": "Full Gradient Theory"
+    },
+    "primaryMetric": {
+      "score": 2.7149534365393415,
+      "scoreError": 0.275208978223393,
+      "scoreConfidence": [
+        2.4397444583159484,
+        2.9901624147627346
+      ],
+      "scorePercentiles": {
+        "0.0": 2.6390311820580474,
+        "50.0": 2.6921276981196245,
+        "90.0": 2.904106891146589,
+        "95.0": 2.904106891146589,
+        "99.0": 2.904106891146589,
+        "99.9": 2.904106891146589,
+        "99.99": 2.904106891146589,
+        "99.999": 2.904106891146589,
+        "99.9999": 2.904106891146589,
+        "100.0": 2.904106891146589
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          2.672253870493992,
+          2.6390311820580474,
+          2.645803031746032
+        ],
+        [
+          2.904106891146589,
+          2.716524118046133,
+          2.7120015257452574
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.thermo.InterfacialTensionBenchmark.gasOilSurfaceTension",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "model": "Simple Gradient Theory"
+    },
+    "primaryMetric": {
+      "score": 13.02820473771279,
+      "scoreError": 1.870752232223008,
+      "scoreConfidence": [
+        11.15745250548978,
+        14.898956969935798
+      ],
+      "scorePercentiles": {
+        "0.0": 12.422606709876543,
+        "50.0": 12.853939236535632,
+        "90.0": 13.845117793103448,
+        "95.0": 13.845117793103448,
+        "99.0": 13.845117793103448,
+        "99.9": 13.845117793103448,
+        "99.99": 13.845117793103448,
+        "99.999": 13.845117793103448,
+        "99.9999": 13.845117793103448,
+        "100.0": 13.845117793103448
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          13.226277796052631,
+          13.746343965753425,
+          13.845117793103448
+        ],
+        [
+          12.422606709876543,
+          12.44728148447205,
+          12.481600677018633
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.thermo.InterfacialTensionBenchmark.gasOilSurfaceTension",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "params": {
+      "model": "Parachor"
+    },
+    "primaryMetric": {
+      "score": 0.0002897070756361123,
+      "scoreError": 0.0002404967208427179,
+      "scoreConfidence": [
+        4.921035479339437e-05,
+        0.0005302037964788302
+      ],
+      "scorePercentiles": {
+        "0.0": 0.00020390942072756415,
+        "50.0": 0.0002895071761914452,
+        "90.0": 0.0003728973692300837,
+        "95.0": 0.0003728973692300837,
+        "99.0": 0.0003728973692300837,
+        "99.9": 0.0003728973692300837,
+        "99.99": 0.0003728973692300837,
+        "99.999": 0.0003728973692300837,
+        "99.9999": 0.0003728973692300837,
+        "100.0": 0.0003728973692300837
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          0.00036726035359433345,
+          0.0003728973692300837,
+          0.0003634100431212182
+        ],
+        [
+          0.00021560430926167228,
+          0.00020390942072756415,
+          0.00021516095788180208
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.thermo.PhaseEnvelopeBenchmark.ptPhaseEnvelopeGasCondensate",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 40.47294828906747,
+      "scoreError": 4.43149254363985,
+      "scoreConfidence": [
+        36.04145574542762,
+        44.904440832707316
+      ],
+      "scorePercentiles": {
+        "0.0": 38.22564983018868,
+        "50.0": 40.60042115,
+        "90.0": 42.75993461702128,
+        "95.0": 42.75993461702128,
+        "99.0": 42.75993461702128,
+        "99.9": 42.75993461702128,
+        "99.99": 42.75993461702128,
+        "99.999": 42.75993461702128,
+        "99.9999": 42.75993461702128,
+        "100.0": 42.75993461702128
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          40.54198916,
+          42.75993461702128,
+          41.35605767346939
+        ],
+        [
+          40.65885314,
+          38.22564983018868,
+          39.29520531372549
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.thermo.PhaseEnvelopeBenchmark.ptPhaseEnvelopeWellFluid",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 6.377428712806186,
+      "scoreError": 0.527629741467465,
+      "scoreConfidence": [
+        5.84979897133872,
+        6.905058454273651
+      ],
+      "scorePercentiles": {
+        "0.0": 6.2284534068322985,
+        "50.0": 6.337936128164557,
+        "90.0": 6.744789124579125,
+        "95.0": 6.744789124579125,
+        "99.0": 6.744789124579125,
+        "99.9": 6.744789124579125,
+        "99.99": 6.744789124579125,
+        "99.999": 6.744789124579125,
+        "99.9999": 6.744789124579125,
+        "100.0": 6.744789124579125
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          6.24850715576324,
+          6.2284534068322985,
+          6.3410724525316455
+        ],
+        [
+          6.3669503333333335,
+          6.744789124579125,
+          6.334799803797468
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.thermo.PhaseEnvelopeBenchmark.saturationPointsWellFluid",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 2,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 2,
+    "warmupTime": "2 s",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "2 s",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 75.28899545741758,
+      "scoreError": 12.695236802693222,
+      "scoreConfidence": [
+        62.59375865472436,
+        87.9842322601108
+      ],
+      "scorePercentiles": {
+        "0.0": 71.46431078571429,
+        "50.0": 73.3034705,
+        "90.0": 82.369396,
+        "95.0": 82.369396,
+        "99.0": 82.369396,
+        "99.9": 82.369396,
+        "99.99": 82.369396,
+        "99.999": 82.369396,
+        "99.9999": 82.369396,
+        "100.0": 82.369396
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          72.35221407142858,
+          71.92046153571428,
+          71.46431078571429
+        ],
+        [
+          74.25472692857143,
+          82.369396,
+          79.37286342307692
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.longrun.DynamicProcessBenchmark.separationControlTransient",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 1,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 1,
+    "warmupTime": "1 ms",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "1 ms",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 33839.758177,
+      "scoreError": 5297.307200288305,
+      "scoreConfidence": [
+        28542.450976711698,
+        39137.06537728831
+      ],
+      "scorePercentiles": {
+        "0.0": 33506.533887,
+        "50.0": 33974.245327,
+        "90.0": 34038.495317,
+        "95.0": 34038.495317,
+        "99.0": 34038.495317,
+        "99.9": 34038.495317,
+        "99.99": 34038.495317,
+        "99.999": 34038.495317,
+        "99.9999": 34038.495317,
+        "100.0": 34038.495317
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          33974.245327,
+          34038.495317,
+          33506.533887
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.longrun.MlTrainingDataBenchmark.processSurrogateDataset",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 1,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 1,
+    "warmupTime": "1 ms",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "1 ms",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 121789.49652233334,
+      "scoreError": 15415.225975149478,
+      "scoreConfidence": [
+        106374.27054718387,
+        137204.7224974828
+      ],
+      "scorePercentiles": {
+        "0.0": 120969.377489,
+        "50.0": 121741.831326,
+        "90.0": 122657.280752,
+        "95.0": 122657.280752,
+        "99.0": 122657.280752,
+        "99.9": 122657.280752,
+        "99.99": 122657.280752,
+        "99.999": 122657.280752,
+        "99.9999": 122657.280752,
+        "100.0": 122657.280752
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          120969.377489,
+          121741.831326,
+          122657.280752
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.longrun.ProcessSimulationBenchmark.gasProcessingTrainSweep",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 1,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 1,
+    "warmupTime": "1 ms",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "1 ms",
+    "measurementBatchSize": 1,
+    "params": {
+      "eos": "SRK"
+    },
+    "primaryMetric": {
+      "score": 10964.823732666666,
+      "scoreError": 2122.1750451375146,
+      "scoreConfidence": [
+        8842.648687529152,
+        13086.99877780418
+      ],
+      "scorePercentiles": {
+        "0.0": 10831.112579,
+        "50.0": 11020.62627,
+        "90.0": 11042.732349,
+        "95.0": 11042.732349,
+        "99.0": 11042.732349,
+        "99.9": 11042.732349,
+        "99.99": 11042.732349,
+        "99.999": 11042.732349,
+        "99.9999": 11042.732349,
+        "100.0": 11042.732349
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          10831.112579,
+          11020.62627,
+          11042.732349
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.longrun.ProcessSimulationBenchmark.gasProcessingTrainSweep",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 1,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 1,
+    "warmupTime": "1 ms",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "1 ms",
+    "measurementBatchSize": 1,
+    "params": {
+      "eos": "PR"
+    },
+    "primaryMetric": {
+      "score": 10958.754639333332,
+      "scoreError": 2603.8299609612664,
+      "scoreConfidence": [
+        8354.924678372066,
+        13562.584600294598
+      ],
+      "scorePercentiles": {
+        "0.0": 10795.596246,
+        "50.0": 11020.213055,
+        "90.0": 11060.454617,
+        "95.0": 11060.454617,
+        "99.0": 11060.454617,
+        "99.9": 11060.454617,
+        "99.99": 11060.454617,
+        "99.999": 11060.454617,
+        "99.9999": 11060.454617,
+        "100.0": 11060.454617
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          11060.454617,
+          11020.213055,
+          10795.596246
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.longrun.PropertyTableBenchmark.olgaThreePhaseTable",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 1,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 1,
+    "warmupTime": "1 ms",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "1 ms",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 12205.513242666668,
+      "scoreError": 1631.6249358622113,
+      "scoreConfidence": [
+        10573.888306804456,
+        13837.13817852888
+      ],
+      "scorePercentiles": {
+        "0.0": 12135.607322,
+        "50.0": 12174.637126,
+        "90.0": 12306.29528,
+        "95.0": 12306.29528,
+        "99.0": 12306.29528,
+        "99.9": 12306.29528,
+        "99.99": 12306.29528,
+        "99.999": 12306.29528,
+        "99.9999": 12306.29528,
+        "100.0": 12306.29528
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          12174.637126,
+          12306.29528,
+          12135.607322
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.longrun.PropertyTableBenchmark.tpPropertyGrid",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 1,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 1,
+    "warmupTime": "1 ms",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "1 ms",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 17122.239208,
+      "scoreError": 2227.373806957753,
+      "scoreConfidence": [
+        14894.865401042247,
+        19349.61301495775
+      ],
+      "scorePercentiles": {
+        "0.0": 17009.690825,
+        "50.0": 17104.990726,
+        "90.0": 17252.036073,
+        "95.0": 17252.036073,
+        "99.0": 17252.036073,
+        "99.9": 17252.036073,
+        "99.99": 17252.036073,
+        "99.999": 17252.036073,
+        "99.9999": 17252.036073,
+        "100.0": 17252.036073
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          17252.036073,
+          17104.990726,
+          17009.690825
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  },
+  {
+    "jmhVersion": "1.37",
+    "benchmark": "com.equinor.neqsim.benchmark.longrun.TwoFluidTransientBenchmark.gasCondensateFlowlineRampUp",
+    "mode": "avgt",
+    "threads": 1,
+    "forks": 1,
+    "jvm": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "jvmArgs": [],
+    "jdkVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-LTS",
+    "warmupIterations": 1,
+    "warmupTime": "1 ms",
+    "warmupBatchSize": 1,
+    "measurementIterations": 3,
+    "measurementTime": "1 ms",
+    "measurementBatchSize": 1,
+    "primaryMetric": {
+      "score": 43532.343531,
+      "scoreError": 3009.2516594033987,
+      "scoreConfidence": [
+        40523.091871596596,
+        46541.5951904034
+      ],
+      "scorePercentiles": {
+        "0.0": 43389.192026,
+        "50.0": 43495.115211,
+        "90.0": 43712.723356,
+        "95.0": 43712.723356,
+        "99.0": 43712.723356,
+        "99.9": 43712.723356,
+        "99.99": 43712.723356,
+        "99.999": 43712.723356,
+        "99.9999": 43712.723356,
+        "100.0": 43712.723356
+      },
+      "scoreUnit": "ms/op",
+      "rawData": [
+        [
+          43712.723356,
+          43389.192026,
+          43495.115211
+        ]
+      ]
+    },
+    "secondaryMetrics": {}
+  }
+]
