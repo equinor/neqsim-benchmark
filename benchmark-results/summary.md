@@ -14,6 +14,7 @@ JUnit result checks that fail on the release but pass on the baseline.
 
 | Benchmark Updated | Release | Baseline | Benchmark Revision | Cases | Lower / Higher | Significant Faster / Slower | Overall Gain | Correctness | Status | Report |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| 2026-12-14 | 3.31.0 | 3.30.0 | B20-89e933 | 79 | 46 / 33 | 10 / 0 | +6.78% | passed | complete | [View results](releases/neqsim-3.31.0/from-3.30.0/run-49339341992-1/comparison.md) |
 | 2026-11-15 | 3.30.0 | 3.29.0 | B16-8d65e2 | 30 | 6 / 24 | 3 / 3 | +8.25% | passed | complete | [View results](releases/neqsim-3.30.0/from-3.29.0/run-45952906227-1/comparison.md) |
 | 2026-11-15 | 3.29.0 | 3.28.0 | B16-8d65e2 | 30 | 26 / 4 | 8 / 0 | +14.98% | passed | complete | [View results](releases/neqsim-3.29.0/from-3.28.0/run-44876015235-1/comparison.md) |
 | 2026-11-14 | 3.28.0 | 3.27.0 | B15-c61b46 | 30 | 11 / 19 | 0 / 0 | +1.03% | passed | complete | [View results](releases/neqsim-3.28.0/from-3.27.0/run-43646179849-1/comparison.md) |
