@@ -51,6 +51,13 @@ in `comparison.json` (`correctness`, `correctness_regressions`), shown in
 Comparisons made before this change show `not recorded`.
 Release creation still requires complete committed results and an exact match between the measured POM snapshot
 and the release commit's POM.
+Merging a POM update on `main` triggers publication using the committed comparison
+from either Check NeqSim Updates or Compare Benchmark Timings. The originating
+run must have succeeded on the default branch in this repository; its run attempt,
+source revision, POM and unchanged benchmark sources are checked before tagging
+the results commit. Successful standalone comparisons also attempt publication,
+even when their source commit does not change the NeqSim version. Existing
+releases are left unchanged; incomplete or stale comparisons are not published.
 
 Each comparison writes one directory per release, baseline, and run:
 
