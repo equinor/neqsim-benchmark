@@ -19,8 +19,11 @@ import org.openjdk.jmh.annotations.Warmup;
 /**
  * Phase envelope and saturation benchmarks.
  *
- * <p>The phase envelope tracer solves Jacobian systems through {@code SysNewtonRhapson}, so it is
- * sensitive to the linear algebra backend. Saturation calculations wrap many nested TP flashes.
+ * <p>
+ * The phase envelope tracer solves Jacobian systems through
+ * {@code SysNewtonRhapson}, so it is
+ * sensitive to the linear algebra backend. Saturation calculations wrap many
+ * nested TP flashes.
  */
 @State(Scope.Thread)
 @BenchmarkMode(Mode.AverageTime)
@@ -63,13 +66,13 @@ public class PhaseEnvelopeBenchmark {
     SystemInterface sys = wellFluid.clone();
     ThermodynamicOperations ops = new ThermodynamicOperations(sys);
     double checksum = 0.0;
-    for (double p : new double[] {10.0, 30.0, 60.0}) {
+    for (double p : new double[] { 10.0, 30.0, 60.0 }) {
       sys.setPressure(p, "bara");
       sys.setTemperature(20.0, "C");
       ops.dewPointTemperatureFlash();
       checksum += sys.getTemperature();
     }
-    for (double t : new double[] {-40.0, 0.0, 40.0}) {
+    for (double t : new double[] { -40.0, 0.0, 20.0 }) {
       sys.setTemperature(t, "C");
       sys.setPressure(50.0, "bara");
       ops.bubblePointPressureFlash(false);
