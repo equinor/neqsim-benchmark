@@ -1,6 +1,10 @@
 name: Release NeqSim Update
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - pom.xml
   workflow_run:
     workflows: [Compare Benchmark Timings]
     types: [completed]
@@ -25,6 +29,8 @@ jobs:
     if: >-
       (github.event_name == 'workflow_dispatch' &&
        github.ref == format('refs/heads/{0}', github.event.repository.default_branch)) ||
+      (github.event_name == 'push' &&
+       github.ref == format('refs/heads/{0}', github.event.repository.default_branch)) ||
       (github.event_name == 'workflow_run' &&
        github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.event != 'pull_request' &&
@@ -48,6 +54,7 @@ jobs:
           BENCHMARK_RUN_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
           BENCHMARK_SOURCE_COMMIT: ${{ github.event.workflow_run.head_sha || github.sha }}
           MANUAL_REQUEST: ${{ github.event_name == 'workflow_dispatch' }}
+          MERGED_UPDATE: ${{ github.event_name == 'push' }}
           RETRY_BENCHMARK_RUN_ID: ${{ inputs.benchmark_run_id }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           CURRENT_BRANCH_COMMIT: ${{ github.sha }}
@@ -89,6 +96,21 @@ jobs:
             raise ValueError("NeqSim dependency not found")
 
           manual_request = os.environ["MANUAL_REQUEST"] == "true"
+          merged_update = os.environ.get("MERGED_UPDATE") == "true"
+
+          def trusted_run(metadata):
+            workflow = metadata.get("path")
+            events = {
+              ".github/workflows/benchmark-timings.yml": ("push", "workflow_dispatch"),
+              ".github/workflows/check-neqsim-updates.yml": ("push", "workflow_dispatch", "schedule", "release"),
+            }
+            return (workflow in events
+                    and metadata.get("event") in events[workflow]
+                    and metadata.get("status") == "completed"
+                    and metadata.get("conclusion") == "success"
+                    and metadata.get("head_branch") == os.environ["DEFAULT_BRANCH"]
+                    and metadata.get("head_repository", {}).get("full_name") == os.environ["GH_REPO"])
+
           retry_run_id = os.environ.get("RETRY_BENCHMARK_RUN_ID", "").strip()
           if retry_run_id:
             if not manual_request:
@@ -100,16 +122,8 @@ jobs:
               text=True))
             if str(metadata.get("id")) != retry_run_id:
               raise ValueError("Benchmark run identifier does not match")
-            if metadata.get("path") != ".github/workflows/benchmark-timings.yml":
-              raise ValueError("Selected run is not a benchmark workflow run")
-            if metadata.get("status") != "completed" or metadata.get("conclusion") != "success":
-              raise ValueError("Selected benchmark run did not complete successfully")
-            if metadata.get("event") not in ("push", "workflow_dispatch"):
-              raise ValueError("Selected benchmark run was not started from the default branch")
-            if metadata.get("head_branch") != os.environ["DEFAULT_BRANCH"]:
-              raise ValueError("Selected benchmark run is not from the default branch")
-            if metadata.get("head_repository", {}).get("full_name") != os.environ["GH_REPO"]:
-              raise ValueError("Selected benchmark run is from a different repository")
+            if not trusted_run(metadata):
+              raise ValueError("Selected run is not a successful trusted benchmark workflow run")
             source_commit = metadata.get("head_sha", "")
             run_id = retry_run_id
             attempt = str(metadata.get("run_attempt", ""))
@@ -125,8 +139,8 @@ jobs:
           changed = neqsim_version(current_pom) != neqsim_version(previous_pom)
           with open(os.environ["GITHUB_OUTPUT"], "a") as output:
             output.write(f"changed={str(changed).lower()}\n")
-          if not changed and not retry_run_id:
-            if manual_request:
+          if (merged_update or manual_request) and not retry_run_id:
+            if merged_update or not changed:
               current_head = os.environ.get("CURRENT_BRANCH_COMMIT", source_commit)
               current_version = neqsim_version(committed_pom(current_head))
               records = []
@@ -150,12 +164,8 @@ jobs:
                   ["gh", "api", f"repos/{os.environ['GH_REPO']}/actions/runs/{candidate_id}"],
                   text=True))
                 if (str(metadata.get("id")) != candidate_id
-                    or metadata.get("path") != ".github/workflows/benchmark-timings.yml"
-                    or metadata.get("status") != "completed"
-                    or metadata.get("conclusion") != "success"
-                    or metadata.get("event") not in ("push", "workflow_dispatch")
-                    or metadata.get("head_branch") != os.environ["DEFAULT_BRANCH"]
-                    or metadata.get("head_repository", {}).get("full_name") != os.environ["GH_REPO"]
+                    or not trusted_run(metadata)
+                    or str(metadata.get("run_attempt")) != candidate_attempt
                     or metadata.get("head_sha") != candidate_source):
                   continue
                 retry_run_id = candidate_id
@@ -166,7 +176,7 @@ jobs:
                   summary.write(f"Using validated benchmark run {candidate_id} for NeqSim "
                                 f"{current_version}.\n")
                 break
-            if not retry_run_id:
+            if not retry_run_id and (merged_update or not changed):
               with open(os.environ["GITHUB_OUTPUT"], "a") as output:
                 output.write("ready=false\n")
               with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
@@ -225,6 +235,7 @@ jobs:
                             ".github/scripts/run-benchmark-timings.sh",
                             ".github/scripts/neqsim-jar-version.py",
                             ".github/scripts/benchmark-revision.py"], check=True)
+            subprocess.run(["git", "merge-base", "--is-ancestor", target, current_head], check=True)
           subprocess.run(["git", "merge-base", "--is-ancestor", source_commit, target], check=True)
           subprocess.run(["git", "diff", "--exit-code", source_commit, target, "--",
                   "src", ".github/scripts/benchmark-timings.py",
