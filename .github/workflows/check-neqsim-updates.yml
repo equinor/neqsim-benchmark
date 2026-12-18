@@ -32,13 +32,6 @@ jobs:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 0
 
-      - name: Set up Java
-        uses: actions/setup-java@v6.1.0
-        with:
-          distribution: temurin
-          java-version: "21"
-          cache: maven
-
       - name: Find the next stable NeqSim release on Maven Central
         id: next
         shell: python
@@ -84,6 +77,17 @@ jobs:
               output.write(f"version={next_version}\nproperty={property_name}\ncurrent={current}\n")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
               summary.write(f"Current NeqSim: {current}. Next release: {next_version or 'none'}.\n")
+
+      # Java and the Maven cache are only needed once a release must be measured. Setting them up
+      # unconditionally made the cache post-step warn on up-to-date runs because no Maven command
+      # had created ~/.m2/repository.
+      - name: Set up Java
+        if: steps.next.outputs.version != ''
+        uses: actions/setup-java@v6.1.0
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
 
       - name: Update to the next stable NeqSim release
         if: steps.next.outputs.version != ''
